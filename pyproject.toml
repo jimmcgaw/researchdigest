@@ -1,0 +1,17 @@
+[project]
+name = "researchdigest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13.9"
+dependencies = [
+    "arxiv>=2.3.1",
+    "ffmpeg>=1.4",
+    "ipython>=9.7.0",
+    "mutagen>=1.47.0",
+    "podcastfy>=0.4.1",
+    "pyyaml>=6.0.3",
+    "tinydb>=4.8.2",
+    "audioop-lts>=0.1.1",
+    "pyaudio>=0.2.14",
+]
